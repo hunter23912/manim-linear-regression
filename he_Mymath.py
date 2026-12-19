@@ -1110,7 +1110,7 @@ class Der_b(Scene):
         
         # 4
         sum_up_text.add(MathTex(
-                r"b", r"=\frac{\sum_{i=1}^{n}x_{i}y_{i}}{\sum_{i=1}^{n}{x_i}^2-n\bar{x}^2}"
+                r"b", r"=\frac{\sum_{i=1}^{n}x_{i}y_{i}-n\bar{x}\bar{y}}{\sum_{i=1}^{n}{x_i}^2-n\bar{x}^2}"
             ).next_to(sum_up_text[0],DOWN).shift(DOWN*0.4)
         )
         sum_up_text[-1][0].set_color_by_gradient(['#84fab0', '#8fd3f4'])
